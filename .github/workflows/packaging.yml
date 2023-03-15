@@ -2,11 +2,11 @@ name: Building Cobbler packages
 
 on:
   push:
-    branches: [ main, release* ]
+    branches: [ openSUSE/factory, suma/4.3, suma/head, uyuni/master ]
     tags:
       - 'v*'
   pull_request:
-    branches: [ main, release* ]
+    branches: [ openSUSE/factory, suma/4.3, suma/head, uyuni/master ]
 
 jobs:
   build-rockylinux8-rpms:
